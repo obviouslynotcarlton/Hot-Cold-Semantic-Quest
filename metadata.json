@@ -1,0 +1,5 @@
+{
+  "name": "Hot & Cold: Semantic Quest",
+  "description": "A world-class semantic word guessing game where you find the secret word based on meaning, associations, and semantic proximity, powered by Gemini 3.",
+  "requestFramePermissions": []
+}
